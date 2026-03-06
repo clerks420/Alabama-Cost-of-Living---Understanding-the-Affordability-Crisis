@@ -1,0 +1,19 @@
+{
+  "_instructions": [
+    "1. Create a public GitHub repository.",
+    "2. Commit this file, data/expenses_al_counties.json, and data/household_scenarios.json.",
+    "3. In updater.py, set UPDATE_MANIFEST_URL to the raw GitHub URL of this file:",
+    "     https://raw.githubusercontent.com/YOUR_ORG/YOUR_REPO/main/update_manifest.json",
+    "4. Update 'data_version' (use YYYY-MM-DD) each time you push new county data.",
+    "5. Update 'app_version' and 'app_download_url' each time you release a new .exe.",
+    "6. Rebuild the exe with build.bat after changing UPDATE_MANIFEST_URL."
+  ],
+  "data_version": "2026-03-03",
+  "app_version": "1.0.0",
+  "app_download_url": "https://github.com/YOUR_ORG/YOUR_REPO/releases/latest",
+  "release_notes": "",
+  "files": {
+    "expenses_al_counties.json": "https://raw.githubusercontent.com/YOUR_ORG/YOUR_REPO/main/data/expenses_al_counties.json",
+    "household_scenarios.json": "https://raw.githubusercontent.com/YOUR_ORG/YOUR_REPO/main/data/household_scenarios.json"
+  }
+}

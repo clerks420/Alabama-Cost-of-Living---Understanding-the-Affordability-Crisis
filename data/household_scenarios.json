@@ -1,0 +1,122 @@
+[
+  {
+    "key": "Single0_PreCliff_Medicaid",
+    "label": "Single income, no dependents",
+    "filing_status": "Single",
+    "people": 1,
+    "dependents": 0,
+    "snap_monthly": 0,
+    "insurance_status_label": "Medicaid",
+    "dual_income": false
+  },
+  {
+    "key": "Single1_PreCliff_Medicaid",
+    "label": "Single income + 1 child",
+    "filing_status": "HoH",
+    "people": 2,
+    "dependents": 1,
+    "snap_monthly": 400,
+    "insurance_status_label": "Medicaid",
+    "dual_income": false
+  },
+  {
+    "key": "Single2_PreCliff_Medicaid",
+    "label": "Single income + 2 children",
+    "filing_status": "HoH",
+    "people": 3,
+    "dependents": 2,
+    "snap_monthly": 650,
+    "insurance_status_label": "Medicaid",
+    "dual_income": false
+  },
+  {
+    "key": "MarriedSingle0_MFJ_Medicaid",
+    "label": "Married, single income, no dependents (MFJ)",
+    "filing_status": "MFJ",
+    "people": 2,
+    "dependents": 0,
+    "snap_monthly": 0,
+    "insurance_status_label": "Medicaid",
+    "dual_income": false
+  },
+  {
+    "key": "MarriedSingle1_MFJ_Medicaid",
+    "label": "Married, single income + 1 child (MFJ)",
+    "filing_status": "MFJ",
+    "people": 3,
+    "dependents": 1,
+    "snap_monthly": 400,
+    "insurance_status_label": "Medicaid",
+    "dual_income": false
+  },
+  {
+    "key": "MarriedSingle2_MFJ_Medicaid",
+    "label": "Married, single income + 2 children (MFJ)",
+    "filing_status": "MFJ",
+    "people": 4,
+    "dependents": 2,
+    "snap_monthly": 650,
+    "insurance_status_label": "Medicaid",
+    "dual_income": false
+  },
+  {
+    "key": "Dual0_PreCliff_Medicaid",
+    "label": "Dual income, no dependents (MFJ)",
+    "filing_status": "MFJ",
+    "people": 2,
+    "dependents": 0,
+    "snap_monthly": 0,
+    "insurance_status_label": "Medicaid",
+    "dual_income": true
+  },
+  {
+    "key": "Dual1_PreCliff_Medicaid",
+    "label": "Dual income + 1 child (MFJ)",
+    "filing_status": "MFJ",
+    "people": 3,
+    "dependents": 1,
+    "snap_monthly": 400,
+    "insurance_status_label": "Medicaid",
+    "dual_income": true
+  },
+  {
+    "key": "Dual2_PreCliff_Medicaid",
+    "label": "Dual income + 2 children (MFJ)",
+    "filing_status": "MFJ",
+    "people": 4,
+    "dependents": 2,
+    "snap_monthly": 650,
+    "insurance_status_label": "Medicaid",
+    "dual_income": true
+  },
+  {
+    "key": "Dual0_MFS_Medicaid",
+    "label": "Dual income, no dependents (MFS)",
+    "filing_status": "MFS",
+    "people": 2,
+    "dependents": 0,
+    "snap_monthly": 0,
+    "insurance_status_label": "Medicaid",
+    "dual_income": true
+  },
+  {
+    "key": "Dual1_MFS_Medicaid",
+    "label": "Dual income + 1 child (MFS)",
+    "filing_status": "MFS",
+    "people": 3,
+    "dependents": 1,
+    "snap_monthly": 400,
+    "insurance_status_label": "Medicaid",
+    "dual_income": true
+  },
+  {
+    "key": "Dual2_MFS_Medicaid",
+    "label": "Dual income + 2 children (MFS)",
+    "filing_status": "MFS",
+    "people": 4,
+    "dependents": 2,
+    "snap_monthly": 650,
+    "insurance_status_label": "Medicaid",
+    "dual_income": true
+  }
+]

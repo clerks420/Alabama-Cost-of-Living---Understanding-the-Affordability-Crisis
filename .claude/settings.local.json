@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:www.feedingamerica.org)",
+      "WebFetch(domain:www.epi.org)",
+      "WebFetch(domain:www.unitedforalice.org)",
+      "WebFetch(domain:povertycenter.columbia.edu)"
+    ]
+  }
+}
